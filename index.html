@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Recipe Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍽 Recipe Explorer</h1>
+    <input type="text" id="search" placeholder="Search recipes...">
+</header>
+
+<main id="recipe-container"></main>
+
+<!-- Modal -->
+<div id="modal" class="modal hidden">
+    <div class="modal-content">
+        <span id="close">&times;</span>
+        <h2 id="modal-title"></h2>
+        <ul id="modal-ingredients"></ul>
+        <ol id="modal-steps"></ol>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
